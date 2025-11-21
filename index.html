@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Магазин</title>
+</head>
+ <link rel="stylesheet" href="style.css">
+<body>
+  <header>
+    <div class="logo">супермегакрутоймагазин</div>
+    <nav>
+      <a href="#" id="navHome">Главная</a>
+      <a href="#" id="navCart">Корзина</a>
+    </nav>
+  </header>
+
+  <section id="homeSection">
+    <h2 style="padding:20px">Список продуктов</h2>
+    <div class="products" id="productsContainer"></div>
+  </section>
+
+  <section id="cartSection" style="display:none">
+    <h2 style="padding:20px">Корзина</h2>
+    <div class="cart" id="cartContainer"></div>
+    <div class="infoBox">
+      <p><b>Количество товаров:</b> <span id="cartCount">0</span></p>
+      <p><b>Общая сумма:</b> <span id="cartSum">0</span> ₽</p>
+      <button id="buyBtn">Купить</button>
+    </div>
+  </section>
+</body>
+<script src="script.js"></script>
+</html>
+
+
